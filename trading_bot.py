@@ -168,7 +168,7 @@ class TradingBot:
             return 1
 
         if len(self.active_close_orders) / self.config.max_orders >= 2/3:
-            cool_down_time = 2 * self.config.wait_time
+            cool_down_time = 4 * self.config.wait_time
         elif len(self.active_close_orders) / self.config.max_orders >= 1/3:
             cool_down_time = self.config.wait_time
         elif len(self.active_close_orders) / self.config.max_orders >= 1/6:
